@@ -14,8 +14,8 @@
 <!--TONIGHT:START-->
 <p align="center">
   <sub>📻 <b>ON THE DECK TONIGHT</b></sub><br/>
-  <a href="https://open.spotify.com/search/Plastic%20Love%20Mariya%20Takeuchi"><b>Plastic Love</b> — Mariya Takeuchi</a><br/>
-  <sub><i>“Whatever happens, happens.” — Spike Spiegel</i></sub>
+  <a href="https://open.spotify.com/search/Borderline%20Tame%20Impala"><b>Borderline</b> — Tame Impala</a><br/>
+  <sub><i>“I can do this all day.” — Steve Rogers</i></sub>
 </p>
 <!--TONIGHT:END-->
 
