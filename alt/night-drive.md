@@ -14,8 +14,8 @@
 <!--TONIGHT:START-->
 <p align="center">
   <sub>📻 <b>ON THE DECK TONIGHT</b></sub><br/>
-  <a href="https://open.spotify.com/search/R%20U%20Mine%3F%20Arctic%20Monkeys"><b>R U Mine?</b> — Arctic Monkeys</a><br/>
-  <sub><i>“I'm gonna be King of the Pirates!” — Monkey D. Luffy</i></sub>
+  <a href="https://open.spotify.com/search/Mayonaka%20no%20Door%20Miki%20Matsubara"><b>Mayonaka no Door</b> — Miki Matsubara</a><br/>
+  <sub><i>“You have to fight to reach your dream.” — Lionel Messi</i></sub>
 </p>
 <!--TONIGHT:END-->
 
