@@ -14,8 +14,8 @@
 <!--TONIGHT:START-->
 <p align="center">
   <sub>📻 <b>ON THE DECK TONIGHT</b></sub><br/>
-  <a href="https://open.spotify.com/search/The%20Less%20I%20Know%20the%20Better%20Tame%20Impala"><b>The Less I Know the Better</b> — Tame Impala</a><br/>
-  <sub><i>“A lesson without pain is meaningless.” — Edward Elric</i></sub>
+  <a href="https://open.spotify.com/search/Plastic%20Love%20Mariya%20Takeuchi"><b>Plastic Love</b> — Mariya Takeuchi</a><br/>
+  <sub><i>“Nothing is true, everything is permitted.” — Assassin's Creed</i></sub>
 </p>
 <!--TONIGHT:END-->
 
