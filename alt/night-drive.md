@@ -14,8 +14,8 @@
 <!--TONIGHT:START-->
 <p align="center">
   <sub>📻 <b>ON THE DECK TONIGHT</b></sub><br/>
-  <a href="https://open.spotify.com/search/Mayonaka%20no%20Door%20Miki%20Matsubara"><b>Mayonaka no Door</b> — Miki Matsubara</a><br/>
-  <sub><i>“Nothing is true, everything is permitted.” — Assassin's Creed</i></sub>
+  <a href="https://open.spotify.com/search/Eventually%20Tame%20Impala"><b>Eventually</b> — Tame Impala</a><br/>
+  <sub><i>“Stand up and walk. Keep moving forward.” — Edward Elric</i></sub>
 </p>
 <!--TONIGHT:END-->
 
